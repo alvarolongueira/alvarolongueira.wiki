@@ -9,8 +9,6 @@ I hope it can be useful and understandable.
 * [Workflow](2.-Workflow) : Challenges that I have had to face. Not all, just which are relevant (and I remember).
 
 
-
-
 If you prefer classic Curriculum Vitae:
 * [CV in Spanish](https://github.com/alvarolongueira/alvarolongueira/blob/master/CV%20Alvaro%20Longueira%20ESP%202022.pdf)
 * [CV in English](https://github.com/alvarolongueira/alvarolongueira/blob/master/CV%20Alvaro%20Longueira%20ENG%202022.pdf)
