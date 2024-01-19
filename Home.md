@@ -10,8 +10,8 @@ I hope it can be useful and understandable.
 
 
 If you prefer classic Curriculum Vitae:
-* [CV in Spanish](https://github.com/alvarolongueira/alvarolongueira/blob/master/CV%20Alvaro%20Longueira%20ESP%202022.pdf)
-* [CV in English](https://github.com/alvarolongueira/alvarolongueira/blob/master/CV%20Alvaro%20Longueira%20ENG%202022.pdf)
+* [CV in Spanish](https://github.com/alvarolongueira/alvarolongueira/blob/master/CV%20Alvaro%20Longueira%20ESP%202023.pdf)
+* [CV in English](https://github.com/alvarolongueira/alvarolongueira/blob/master/CV%20Alvaro%20Longueira%20ENG%202023.pdf)
 
 
 Thank you for your time.
